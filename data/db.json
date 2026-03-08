@@ -1,0 +1,15 @@
+{
+  "users": [
+    {
+      "username": "voce",
+      "displayName": "Você",
+      "passwordHash": "ce4950614b62e61b9ec1907176ce1ae2a9f35946fd097005de079799c54b8196"
+    },
+    {
+      "username": "ela",
+      "displayName": "Sua Namorada",
+      "passwordHash": "TROQUE_PELO_HASH"
+    }
+  ],
+  "albums": []
+}
